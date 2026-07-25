@@ -1,0 +1,7 @@
+.idea/
+.vs/
+**/bin/
+**/obj/
+secrets/db_password.txt
+secrets/application.properties
+.env
